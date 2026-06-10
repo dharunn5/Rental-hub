@@ -11,10 +11,12 @@ export default function Navbar() {
         <div className="h-20 flex items-center justify-between">
 
           {/* Logo */}
-          <h1 className="text-2xl font-bold text-blue-600">
-            Rentify
-          </h1>
-
+         <h1
+  className="text-4xl text-blue-800"
+  style={{ fontFamily: "Libre Caslon Text, serif", fontWeight: "700" }}
+>
+  Rental Hub
+</h1>
           {/* Desktop Menu */}
           <nav className="hidden lg:flex items-center gap-8">
 
