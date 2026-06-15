@@ -99,20 +99,20 @@ export default function Navbar() {
               onMouseEnter={() => setLoginDropdown(true)}
               onMouseLeave={() => setLoginDropdown(false)}
             >
-              <button className="flex items-center gap-1 px-5 py-2 rounded-full border border-gray-300 hover:bg-gray-100">
+              <button className="flex items-center gap-1 px-5 py-2 rounded-full bg-blue-600 text-white hover:bg-blue-700">
                 Login
                 <ChevronDown size={16} />
               </button>
 
               {loginDropdown && (
-                <div className="absolute right-0 top-full w-48 bg-white rounded-xl shadow-lg border">
+                <div className="absolute center-0 top-full w-30 bg-white rounded-xl shadow-lg border">
                   <ul className="py-2">
                     <li>
                       <a
                         href="/login/customer"
                         className="block px-4 py-2 hover:bg-gray-100"
                       >
-                        Customer Login
+                        Customer
                       </a>
                     </li>
 
@@ -121,7 +121,7 @@ export default function Navbar() {
                         href="/login/owner"
                         className="block px-4 py-2 hover:bg-gray-100"
                       >
-                        Owner Login
+                        Owner
                       </a>
                     </li>
                   </ul>
@@ -129,9 +129,9 @@ export default function Navbar() {
               )}
             </div>
 
-            <button className="px-5 py-2 rounded-full bg-blue-600 text-white hover:bg-blue-700">
+            {/* <button className="px-5 py-2 rounded-full bg-blue-600 text-white hover:bg-blue-700">
               List Property
-            </button>
+            </button> */}
           </div>
 
           {/* Mobile Menu Button */}
@@ -158,8 +158,8 @@ export default function Navbar() {
 
               <a href="#">Pricing</a>
 
-              <button className="w-full py-2 rounded-full border">
-                Login
+              <button className="w-full py-2 rounded-full bg-blue-600 text-white">
+                Logind
               </button>
 
               <button className="w-full py-2 rounded-full bg-blue-600 text-white">
