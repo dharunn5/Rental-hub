@@ -4,6 +4,8 @@ import { ChevronDown, Menu, X } from "lucide-react";
 export default function Navbar() {
   const [propertyDropdown, setPropertyDropdown] = useState(false);
   const [loginDropdown, setLoginDropdown] = useState(false);
+  const [vehiclesDropdown, setVehiclesDropdown] = useState(false);
+  const [electronicsDropdown, setElectronicsDropdown] = useState(false);
   const [mobileMenu, setMobileMenu] = useState(false);
 
   return (
@@ -32,19 +34,13 @@ export default function Navbar() {
               onMouseLeave={() => setPropertyDropdown(false)}
             >
               <button className="flex items-center gap-1 font-medium hover:text-blue-600">
-                Properties
+                PROPERTIES
                 <ChevronDown size={18} />
               </button>
 
               {propertyDropdown && (
-                <div className="absolute top-full left-0 bg-white shadow-xl rounded-2xl w-64 p-4 border">
+                <div className="absolute top-full left-0 bg-white shadow-xl rounded-2xl w-60 p-4 border">
                   <ul className="space-y-3">
-                    <li>
-                      <a href="#" className="hover:text-blue-600">
-                        Apartments
-                      </a>
-                    </li>
-
                     <li>
                       <a href="#" className="hover:text-blue-600">
                         Villas
@@ -53,7 +49,13 @@ export default function Navbar() {
 
                     <li>
                       <a href="#" className="hover:text-blue-600">
-                        Houses
+                        Appartments
+                      </a>
+                    </li>
+
+                    <li>
+                      <a href="#" className="hover:text-blue-600">
+                      Commercial  {/* Building/ Shop Commercial */}
                       </a>
                     </li>
 
@@ -65,13 +67,93 @@ export default function Navbar() {
 
                     <li>
                       <a href="#" className="hover:text-blue-600">
-                        Luxury Homes
+                        Luxury Home
                       </a>
                     </li>
                   </ul>
                 </div>
               )}
             </div>
+
+            <div
+              className="relative py-2"
+              onMouseEnter={() => setVehiclesDropdown(true)}
+              onMouseLeave={() => setVehiclesDropdown(false)}
+            >
+              <button className="flex items-center gap-1 font-medium hover:text-blue-600">
+                VEHICLES
+                <ChevronDown size={18} />
+              </button>
+
+              {vehiclesDropdown && (
+                <div className="absolute top-full left-0 bg-white shadow-xl rounded-2xl w-50 p-4 border">
+                  <ul className="space-y-3">                    
+                    <li>
+                      <a href="#" className="hover:text-blue-600">
+                        Two-wheeler
+                      </a>
+                    </li>
+
+                    <li>
+                      <a href="#" className="hover:text-blue-600">
+                      Four-wheeler  {/* Building/ Shop Commercial */}
+                      </a>
+                    </li>
+
+                    <li>
+                      <a href="#" className="hover:text-blue-600">
+                        Bus
+                      </a>
+                    </li>
+
+                    <li>
+                      <a href="#" className="hover:text-blue-600">
+                        Truck
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+              )}
+            </div>
+
+            <button className="flex items-center gap-1 font-medium hover:text-blue-600">
+                Electronics
+                <ChevronDown size={18} />
+              </button>
+
+              {vehiclesDropdown && (
+                <div className="absolute top-full left-0 bg-white shadow-xl rounded-2xl w-50 p-4 border">
+                  <ul className="space-y-3">                    
+                    <li>
+                      <a href="#" className="hover:text-blue-600">
+                        Photo/Videography
+                      </a>
+                    </li>
+
+                    <li>
+                      <a href="#" className="hover:text-blue-600">
+                      Four-wheeler  {/* Building/ Shop Commercial */}
+                      </a>
+                    </li>
+
+                    <li>
+                      <a href="#" className="hover:text-blue-600">
+                        Bus
+                      </a>
+                    </li>
+
+                    <li>
+                      <a href="#" className="hover:text-blue-600">
+                        Truck
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+              )}
+            </div>
+
+            
+
 
             <a href="#" className="hover:text-blue-600">
               Services
@@ -100,7 +182,7 @@ export default function Navbar() {
               onMouseLeave={() => setLoginDropdown(false)}
             >
               <button className="flex items-center gap-1 px-5 py-2 rounded-full bg-blue-600 text-white hover:bg-blue-700">
-                Login
+                Sign in
                 <ChevronDown size={16} />
               </button>
 
@@ -112,7 +194,7 @@ export default function Navbar() {
                         href="/login/customer"
                         className="block px-4 py-2 hover:bg-gray-100"
                       >
-                        Customer
+                        Renter
                       </a>
                     </li>
 
